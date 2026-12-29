@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "name": "US & Politics",
+      "label_ru": "США и политика",
+      "prompt_hint": "US domestic politics, Congress, Senate, White House, elections, courts, and US foreign policy decisions.",
+      "aliases": ["us", "usa", "us news", "united states", "politics", "us politics"],
+      "subreddits": ["news", "politics", "ModeratePolitics"],
+      "keywords": ["\\busa\\b", "\\bu\\.s\\.?\\b", "united\\s+states", "\\bamerica\\b", "\\bcongress\\b", "\\bsenate\\b", "white\\s+house", "\\bpolitics\\b"]
+    },
+    {
+      "name": "World News",
+      "label_ru": "Мировые новости",
+      "prompt_hint": "International politics, diplomacy, elections, conflicts, and foreign affairs around the globe.",
+      "aliases": ["world", "international", "global", "foreign affairs"],
+      "subreddits": ["worldnews", "geopolitics", "europe", "news"],
+      "keywords": ["\\bglobal\\b", "\\bworld\\b", "\\binternational\\b", "\\beurope\\b", "\\basia\\b", "\\bforeign\\b", "geopolit"]
+    },
+    {
+      "name": "Technology",
+      "label_ru": "Технологии",
+      "prompt_hint": "AI models and apps, software, chips and hardware, consumer tech, cybersecurity, and video games.",
+      "aliases": ["tech", "ai", "software", "cybersecurity"],
+      "subreddits": ["technology", "artificial", "cybersecurity", "technews"],
+      "keywords": ["\\btech", "\\bai\\b", "artificial\\s+intelligence", "\\bcyber", "\\bsoftware\\b", "\\bstartup", "\\bsemiconductor", "\\bchip"]
+    },
+    {
+      "name": "Economics",
+      "label_ru": "Экономика",
+      "prompt_hint": "Stock markets, central banks, interest rates, commodities, macroeconomy, corporate finance, layoffs, and startup funding.",
+      "aliases": ["economy", "business", "finance", "finances", "markets"],
+      "subreddits": ["Economics", "business", "finance"],
+      "keywords": ["financ", "econom", "\\bmarket", "\\bwall\\s+street\\b", "\\bstock", "\\bbusiness", "\\binflation\\b", "\\blayoff", "\\bfunding\\b", "\\bfed\\b"]
+    },
+    {
+      "name": "Science & Culture",
+      "label_ru": "Наука и культура",
+      "prompt_hint": "Scientific discoveries, space, health, medicine, environment, movies, TV, books, arts, sports, and lifestyle.",
+      "aliases": ["science", "culture", "entertainment", "sports", "health"],
+      "subreddits": ["science", "movies", "gaming", "books"],
+      "keywords": ["\\bscience\\b", "\\bspace\\b", "\\bhealth\\b", "\\bclimate\\b", "\\bmovie", "\\bfilm\\b", "\\bculture\\b", "\\bsport", "\\bgaming\\b"]
+    },
+    {
+      "name": "Other",
+      "label_ru": "Разное",
+      "prompt_hint": "Any notable story that does not clearly fit the categories above.",
+      "aliases": ["misc", "general"],
+      "subreddits": ["news", "worldnews", "science", "movies", "gaming"],
+      "keywords": []
+    }
+  ]
+}

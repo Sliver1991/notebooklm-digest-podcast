@@ -1,0 +1,7 @@
+notebooklm-py[browser]
+pyperclip
+google-genai
+ollama
+googlenewsdecoder
+httpx
+pydantic

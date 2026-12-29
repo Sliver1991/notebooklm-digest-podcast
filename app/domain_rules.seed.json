@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "domains": {
+    "abc.net.au": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "aljazeera.com": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "apnews.com": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "arstechnica.com": {
+      "state": "BLOCK",
+      "reason": "Bot-detection challenge blocks automated access",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "axios.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "bbc.com": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "bloomberg.com": {
+      "state": "BLOCK",
+      "reason": "Paywall and anti-bot challenge",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "cbc.ca": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "cbsnews.com": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "cnbc.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "cnet.com": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "cnn.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering; direct crawler import fails",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "digg.com": {
+      "state": "SPECIAL",
+      "reason": "Aggregator story page resolved to original publisher URL via resolve_digg",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": "",
+      "function": "resolve_digg"
+    },
+    "dw.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering; direct crawler import fails",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "economist.com": {
+      "state": "BLOCK",
+      "reason": "Paywall and anti-bot challenge",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "forbes.com": {
+      "state": "BLOCK",
+      "reason": "Anti-bot access restriction",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "fortune.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "ft.com": {
+      "state": "BLOCK",
+      "reason": "Hard subscription paywall",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "jewishrhody.com": {
+      "state": "SPECIAL",
+      "reason": "Syndication stub resolved to external publisher URL via resolve_jewishrhody",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": "",
+      "function": "resolve_jewishrhody"
+    },
+    "latimes.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "nbcnews.com": {
+      "state": "BLOCK",
+      "reason": "Subscription paywall or access restriction",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "newyorker.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "npr.org": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "nytimes.com": {
+      "state": "BLOCK",
+      "reason": "Paywall and anti-bot challenge",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "pbs.org": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "politico.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "reuters.com": {
+      "state": "BLOCK",
+      "reason": "Anti-bot security challenge",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "techcrunch.com": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "telegraph.co.uk": {
+      "state": "BLOCK",
+      "reason": "Hard subscription paywall",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "theatlantic.com": {
+      "state": "BLOCK",
+      "reason": "Hard subscription paywall",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "theguardian.com": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "thehill.com": {
+      "state": "BLOCK",
+      "reason": "Anti-bot verification challenge",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "theverge.com": {
+      "state": "BLOCK",
+      "reason": "Subscription paywall",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "time.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "tomshardware.com": {
+      "state": "PASS",
+      "reason": "Freely readable standalone article",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "washingtonpost.com": {
+      "state": "BLOCK",
+      "reason": "Subscription paywall or repeated download failures",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "wired.com": {
+      "state": "BLOCK",
+      "reason": "Subscription paywall",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "wsj.com": {
+      "state": "BLOCK",
+      "reason": "Paywall and anti-bot security block",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    },
+    "yahoo.com": {
+      "state": "DL",
+      "reason": "Readable via local browser PDF rendering after stripping consent overlay",
+      "consecutive_failures": 0,
+      "total_successes": 0,
+      "total_failures": 0,
+      "last_updated": ""
+    }
+  }
+}

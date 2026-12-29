@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "provider": "waha",
+  "base_url": "http://127.0.0.1:3000",
+  "api_key": "YOUR_LOCAL_WAHA_API_KEY",
+  "session": "default",
+  "recipient": "15551234567",
+  "test_recipient": "15559876543",
+  "message": "Your news podcast is ready!",
+  "select_message": "Select today's news topics:\n{url}"
+}

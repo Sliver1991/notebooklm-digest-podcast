@@ -1,0 +1,29 @@
+# Python & virtual environment
+.venv/
+app/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local secrets & personal configs
+.env
+app/.env
+app/notify_config.json
+app/profiles.json
+app/categories.json
+
+# Personal launchers
+*.local.bat
+
+# Runtime state, logs, caches, browser sessions, and generated media
+logs/
+app/data/
+app/waha_sessions/
+app/domain_rules.json
+app/source_health.json
+*.m4a
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db

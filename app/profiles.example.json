@@ -1,0 +1,43 @@
+{
+  "default_profile": "local",
+  "profiles": {
+    "local": {
+      "display_name": "Local",
+      "notebooklm_profile": "default",
+      "gnews_profile_dir": "data/browser_profile/google_news",
+      "gnews_cache_file": "data/gnews_cache.json",
+      "gnews_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US%3Aen",
+      "snapshot_file": "data/last_run.json",
+      "checkpoints_dir": "data/checkpoints",
+      "translate": false,
+      "selector_lang": "en",
+      "tunnel_mode": "none",
+      "auto_open_selector": true,
+      "notify_mode": "windows",
+      "audio_length": "auto",
+      "audio_language": "english",
+      "grouped_cache_save_path": "data/grouped_topics_shared.json",
+      "grouped_cache_reuse_path": null,
+      "grouped_cache_max_age_hours": 0.0
+    },
+    "family_mobile": {
+      "display_name": "Family Mobile",
+      "notebooklm_profile": "family",
+      "gnews_profile_dir": "data/browser_profile/google_news_family",
+      "gnews_cache_file": "data/gnews_cache_family.json",
+      "gnews_url": "https://news.google.com/home?hl=en-US&gl=US&ceid=US%3Aen",
+      "snapshot_file": "data/last_run_family.json",
+      "checkpoints_dir": "data/checkpoints_family",
+      "translate": true,
+      "selector_lang": "ru",
+      "tunnel_mode": "auto",
+      "auto_open_selector": false,
+      "notify_mode": "whatsapp",
+      "audio_length": "default",
+      "audio_language": null,
+      "grouped_cache_save_path": null,
+      "grouped_cache_reuse_path": "data/grouped_topics_shared.json",
+      "grouped_cache_max_age_hours": 20.0
+    }
+  }
+}
